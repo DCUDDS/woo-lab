@@ -7,7 +7,6 @@
 ## 아직 남은 것 (완료되면 지운다)
 - 연구원 3명(홍지호, 우상현, 최은율)의 영문 이름, 연구 주제, 사진. 지금은 한글 이름과 과정만 표시한다. 영문 이름을 추측해서 쓰지 않는다.
 - PI의 학력·경력 중 박사학위 연도.
-- 로고: images/lab-logo.png 파일이 없어서 헤더에 글자 "DDS Lab"이 대신 표시된다(onerror 처리). 로고 이미지를 받으면 그 이름으로 저장한다(투명 배경 PNG, 가로형).
 - 지도: contact.html의 지도는 "대구가톨릭대학교 효성캠퍼스" 검색어로 되어 있다. 성토마스관(D9) 좌표를 알게 되면 q=위도,경도&z=18 로 바꾼다.
 - 논문 25편은 PubMed·Crossref에서 확인해 넣었다(정오표와 동명이인 논문 제외). 빠진 논문이 있는지 사용자 확인이 필요하다. 교신저자 표시는 하지 않았다.
 - 연구 분야 설명(research.html)과 About 문구(index.html)는 초안이다. 사용자가 다르다고 하면 고친다.
@@ -15,6 +14,7 @@
 ## 기본 작업 방식
 - 사이트는 다중 페이지 구조: index.html(히어로 + About + Research Areas 요약 + Latest News), research.html, people.html, publications.html, news.html, contact.html + 공용 style.css, script.js + images/ 폴더. GitHub Pages가 main 브랜치를 배포한다.
 - 헤더(로고 + 메뉴)와 푸터는 6개 HTML 파일에 같은 마크업이 각각 들어 있다. 메뉴·로고·푸터를 바꿀 때는 6개 파일을 모두 수정한다. 현재 페이지 메뉴에는 class="active" aria-current="page"를 붙인다.
+- 로고는 images/lab-logo.png(투명 배경, 가로형, 파란색 마이크로니들 그림 + "DDS Lab"). 바꿀 때는 같은 이름으로 덮어쓴다.
 - 스타일은 style.css, 스크립트(구 주소 index.html#research 등의 리다이렉트, 논문 번호·연도별 개수 자동 생성)는 script.js에서만 수정한다.
 - 요청을 받으면 수정 → 브라우저(Playwright)로 바뀐 페이지를 데스크톱 1400px, 모바일 390px 화면 확인 → main에 바로 커밋·푸시한다. main에 직접 푸시할 수 없는 환경이면 작업 브랜치에 푸시한 뒤 풀 리퀘스트를 만들고, 사용자에게 GitHub에서 "Merge pull request" 버튼을 누르는 방법을 알려준다.
 - 결과가 달라지는 정보(저자 순서, 직위, 어느 사진을 바꿀지 등)가 모호할 때만 질문한다.
