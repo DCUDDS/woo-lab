@@ -1,18 +1,16 @@
-# Woo Lab 홈페이지 관리 규칙
+# DDS Lab 홈페이지 관리 규칙
 
-이 저장소는 대구가톨릭대학교 제약공학과 우미란 교수 연구실(Woo Lab) 홈페이지다.
+이 저장소는 대구가톨릭대학교 제약공학과 우미란 교수 연구실(DDS Lab) 홈페이지다.
 경상국립대학교 약학대학 PRECISE Lab(천승현 교수) 홈페이지 구조를 그대로 가져와 내용만 바꾼 것이다.
 사용자는 GitHub과 코딩에 익숙하지 않다. 설명은 쉬운 한국어로 하고, git 용어(커밋, 푸시, 브랜치)를 쓸 때는 한 번씩 풀어서 말한다.
 
-## 처음 받았을 때 확인할 것 (완료되면 이 구역을 지운다)
-아래 항목은 임시 값이거나 비어 있다. 사용자에게 한 번에 묶어서 묻고, 답을 받은 항목부터 채운다.
-- 연구실 이름: 현재 임시로 "Woo Lab". 다른 이름(약자 포함)을 원하면 6개 HTML의 title·로고 alt·brand-fallback·footer, index.html hero-label과 "Our Focus" 블록, 본문 속 "Woo Lab"을 모두 바꾼다.
-- 로고: images/lab-logo.png 파일이 아직 없어서 헤더에 글자 "Woo Lab"이 대신 표시된다(onerror 처리). 로고 이미지를 받으면 그 이름으로 저장한다(투명 배경 PNG, 가로형).
-- people.html: [직위 입력], [이전 경력 입력], [학위 입력] 자리, PI 사진(images/piprofile.jpg — 없으면 이니셜 MW 표시), 연구원 카드 2개(지금은 예시).
-- contact.html: [건물명·호실 입력], [이메일 입력], [전화번호 입력]. 이메일·전화는 원래 양식처럼 <a href="mailto:...">, <a href="tel:+82-...">로 넣는다. 지도는 현재 "대구가톨릭대학교 효성캠퍼스" 검색어로 되어 있으니, 건물을 알려주면 그 건물 좌표(q=위도,경도&z=18)로 바꾼다.
-- publications.html: PubMed에서 저자 "Woo MR" + 소속(한양대 약대, 대구가톨릭대 제약공학과, Georgia Tech)으로 찾은 논문과 공동연구자 홈페이지에 실린 논문 27편을 넣어 두었다. 동명이인이 섞였거나 빠진 논문이 있는지 사용자에게 확인받는다. 공동 제1저자·교신저자 표시는 아직 반영하지 않았다.
-- 연구 분야 5개(research.html)와 About 문구(index.html)는 위 논문을 바탕으로 작성한 초안이다. 사용자가 실제 연구 방향과 다르다고 하면 그에 맞게 고친다.
-- 이미지: research-*.jpg, research-framework.jpg, home-hero.jpg는 아직 PRECISE Lab 그림을 임시로 둔 상태다. 사용자가 GPT로 새로 만들어 주면 교체한다(아래 '이미지' 참고). 연구 모식도는 PRECISE Lab 글자가 들어 있으므로 반드시 교체해야 한다.
+## 아직 남은 것 (완료되면 지운다)
+- 연구원 3명(홍지호, 우상현, 최은율)의 영문 이름, 연구 주제, 사진. 지금은 한글 이름과 과정만 표시한다. 영문 이름을 추측해서 쓰지 않는다.
+- PI의 학력·경력 중 박사학위 연도.
+- 로고: images/lab-logo.png 파일이 없어서 헤더에 글자 "DDS Lab"이 대신 표시된다(onerror 처리). 로고 이미지를 받으면 그 이름으로 저장한다(투명 배경 PNG, 가로형).
+- 지도: contact.html의 지도는 "대구가톨릭대학교 효성캠퍼스" 검색어로 되어 있다. 성토마스관(D9) 좌표를 알게 되면 q=위도,경도&z=18 로 바꾼다.
+- 논문 25편은 PubMed·Crossref에서 확인해 넣었다(정오표와 동명이인 논문 제외). 빠진 논문이 있는지 사용자 확인이 필요하다. 교신저자 표시는 하지 않았다.
+- 연구 분야 설명(research.html)과 About 문구(index.html)는 초안이다. 사용자가 다르다고 하면 고친다.
 
 ## 기본 작업 방식
 - 사이트는 다중 페이지 구조: index.html(히어로 + About + Research Areas 요약 + Latest News), research.html, people.html, publications.html, news.html, contact.html + 공용 style.css, script.js + images/ 폴더. GitHub Pages가 main 브랜치를 배포한다.
@@ -43,9 +41,9 @@
 
 ## 연구 모식도·일러스트
 - 연구 모식도 images/research-framework.jpg (가로로 긴 그림, 약 1880×830 — 글자가 많은 그림이라 1200px 규칙의 예외. research.html 소개글 아래와 index.html Research Areas 요약 블록의 <figure class="research-framework">). 흐름: Drug candidates → Formulation design(01~04 + AI) → Patient benefit.
-- 홈 상단 사진 images/home-hero.jpg (약 1980×790 — 히어로 전체 폭에 깔리므로 1200px 규칙의 예외). index.html의 .hero-wrap 안 <figure class="hero-image">. 데스크톱(1101px 이상)은 사진이 히어로 아래쪽 전체 폭에 깔리고, 흰색 그라데이션으로 왼쪽(글 영역)은 흐린 워터마크·오른쪽은 선명하게 보인다. 그래서 사진의 중요한 내용은 오른쪽 절반에 있어야 한다. 1100px 이하는 사진이 글 위 띠로 올라간다.
-- 분야별 그림 images/research-{oral,lai,nano,topical,ai}.jpg (1200×800, research.html 각 .research-item의 <figure class="research-image">). 01 Oral Bioavailability, 02 Long-acting Injectables, 03 Nanoparticle & Micelle Carriers, 04 Topical & Transdermal, 05 AI-driven Formulation Design. 세로 목록이며 짝수 항목은 그림이 왼쪽.
-- 분야별 그림·모식도 스타일: 귀여운 3D 클레이 미니어처 일러스트(밝은 배경 위에 노트북 화면의 분석 그래프 + 제형/약 + 연구 주제 요소). 사진 장면이나 추상 이미지는 쓰지 않는다. 사용자가 AI(GPT)로 생성해 제공한다.
+- 홈 상단 그림 images/home-hero.jpg (약 1980×790 — 히어로 전체 폭에 깔리므로 1200px 규칙의 예외). index.html의 .hero-wrap 안 <figure class="hero-image">. 데스크톱(1101px 이상)은 사진이 히어로 아래쪽 전체 폭에 깔리고, 흰색 그라데이션으로 왼쪽(글 영역)은 흐린 워터마크·오른쪽은 선명하게 보인다. 그래서 사진의 중요한 내용은 오른쪽 절반에 있어야 한다. 1100px 이하는 사진이 글 위 띠로 올라간다.
+- 분야별 그림 images/research-{oral,microneedle,nano,topical,ai}.jpg (1200×800, research.html 각 .research-item의 <figure class="research-image">). 01 Oral Bioavailability, 02 Microneedles, 03 Nanoparticle & Micelle Carriers, 04 Topical & Transdermal, 05 AI-driven Formulation Design. 세로 목록이며 짝수 항목은 그림이 왼쪽.
+- 분야별 그림·모식도 스타일: 귀여운 3D 클레이 미니어처 일러스트(밝은 배경 위에 노트북 화면의 분석 그래프 + 제형/약 + 연구 주제 요소). 사진 장면이나 추상 이미지는 쓰지 않는다. 현재 그림은 Claude가 Blender(3D 프로그램)로 만든 것이며, 사용자가 GPT 등으로 만든 그림을 주면 교체한다.
 - Formulation Platforms & Methods(research.html): 3열×2행. 1행 Platform(Solid Dispersion & Inclusion, Lipid-based Systems, Polymeric Carriers), 2행 Method(Particle Engineering, Characterization & PK, Machine Learning & QbD, 윗선 브론즈). 카드는 아이콘 + 구분 라벨 + 제목 + 설명 + 키워드 칩. 아이콘 images/approach-{sd,lipid,polymer,particle,charac,ml}.svg (64×64 색 채운 플랫 아이콘, 아래 색상만 사용).
 - 색상: --main #174A45, --accent #B5844A, --gray #6F7774, --line #E3E7E5. 보조 틸 #2E6B64 #5E938B #A9C8C2 #DCEAE7 #F2F7F6, 보조 브론즈 #D9B98C #F3E7D6 #8C6334. 연구실 색을 바꾸고 싶다고 하면 style.css의 :root 변수와 SVG 아이콘 색을 함께 바꾸고, 그림 프롬프트의 색 지정도 바꿔 준다.
 
