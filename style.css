@@ -507,6 +507,112 @@ header {
 }
 
 
+/* 홈 사진 자동 넘김: active 사진만 보이고 나머지는 그 위에 겹쳐 숨김 */
+
+.hero-image img {
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition: opacity 1.2s ease, visibility 1.2s;
+
+}
+
+
+.hero-image img.active {
+
+  opacity: 1;
+
+  visibility: visible;
+
+}
+
+
+.hero-image img + img {
+
+  position: absolute;
+
+  inset: 0;
+
+  height: 100%;
+
+  object-fit: cover;
+
+}
+
+
+.hero-dots {
+
+  position: absolute;
+
+  right: 24px;
+
+  bottom: 18px;
+
+  z-index: 2;
+
+  display: flex;
+
+}
+
+
+.hero-dots button {
+
+  width: 28px;
+
+  height: 28px;
+
+  padding: 8px;
+
+  border: 0;
+
+  background: none;
+
+  cursor: pointer;
+
+}
+
+
+.hero-dots button::before {
+
+  content: "";
+
+  display: block;
+
+  width: 12px;
+
+  height: 12px;
+
+  border: 2px solid #FFFFFF;
+
+  border-radius: 50%;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.6);
+
+}
+
+
+.hero-dots button.active::before {
+
+  background: #FFFFFF;
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-image img {
+
+    transition: none;
+
+  }
+
+}
+
+
 /* 데스크톱: 사진은 오른쪽 절반에 선명하게, 왼쪽 가장자리만 부드럽게 */
 
 .hero-image::after {
@@ -1703,6 +1809,17 @@ footer {
     object-fit: cover;
 
     object-position: center 78%;
+
+  }
+
+
+  .hero-dots {
+
+    top: 12px;
+
+    right: 14px;
+
+    bottom: auto;
 
   }
 
