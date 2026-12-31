@@ -970,6 +970,35 @@ section {
   margin-bottom: 16px;
 }
 
+/* 그래프: 잘리지 않게 전체를 보여주고 옅은 테두리 */
+.research-card img.research-graph {
+  object-fit: contain;
+  background: #FFFFFF;
+}
+
+img.research-graph {
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+}
+
+/* 논문 그림 출처 */
+.research-image figcaption,
+.photo-source {
+  margin-top: 10px;
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.photo-source {
+  margin: -24px 0 36px;
+}
+
+.research-image figcaption a,
+.photo-source a {
+  color: inherit;
+}
+
 /* 마이크로니들: 바늘 끝이 잘리지 않게 위쪽 기준 */
 .research-card:nth-child(2) img {
   object-position: center top;
