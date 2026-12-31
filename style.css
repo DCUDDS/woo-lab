@@ -785,6 +785,18 @@ section {
 
 
 
+/* 분야별 그림 아래 실제 사진 */
+.research-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.research-photos img {
+  border-radius: 14px;
+}
+
 /* 연구 모식도 */
 
 .research-framework {
