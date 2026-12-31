@@ -293,6 +293,10 @@ header {
 }
 
 
+.hero-description + .hero-description {
+  margin-top: 12px;
+}
+
 .hero-description strong {
 
   color: var(--text);
