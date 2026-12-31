@@ -925,24 +925,76 @@ section {
   border-radius: 14px;
 }
 
-/* 연구 모식도 */
+/* 사진 두 장만 나란히 (큰 사진 없음) */
 
-.research-framework {
+.research-photos-pair {
+  margin-top: 0;
+}
 
-  margin: 0 0 60px;
+.research-photos-pair img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 24px;
+}
 
+.research-item {
+  scroll-margin-top: 140px;
 }
 
 
-.research-framework img {
+/* 홈: 연구 분야 사진 카드 (같은 크기, 윗줄 3장, 아랫줄 2장 가운데) */
 
+.research-cards {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 36px 24px;
+  margin-bottom: 50px;
+}
+
+.research-card {
+  grid-column: span 2;
+  color: var(--main);
+  text-decoration: none;
+}
+
+.research-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.research-card img {
   display: block;
-
   width: 100%;
-
   height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
 
-  border-radius: 24px;
+.research-card .research-number {
+  margin-bottom: 4px;
+}
+
+.research-card strong {
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.research-card:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 800px) {
+
+  .research-cards {
+    gap: 30px;
+  }
+
+  .research-card,
+  .research-card:nth-child(4) {
+    grid-column: 1 / -1;
+  }
 
 }
 
