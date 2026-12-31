@@ -282,6 +282,11 @@ header {
 }
 
 
+.hero-statement small {
+  font-size: 0.75em;
+  font-weight: 500;
+}
+
 .hero-description {
 
   color: var(--gray);
