@@ -388,7 +388,7 @@ header {
 
   .hero-wrap .hero {
 
-    grid-template-columns: minmax(0, 700px);
+    grid-template-columns: minmax(0, min(640px, 48vw));
 
     padding-top: 100px;
 
@@ -507,7 +507,7 @@ header {
 }
 
 
-/* 왼쪽은 흐린 워터마크, 오른쪽으로 갈수록 선명하게 */
+/* 데스크톱: 사진은 오른쪽 절반에 선명하게, 왼쪽 가장자리만 부드럽게 */
 
 .hero-image::after {
 
@@ -517,14 +517,36 @@ header {
 
   inset: 0;
 
-  background:
-    linear-gradient(180deg, #FFFFFF 0%, rgba(255, 255, 255, 0.85) 14%, rgba(255, 255, 255, 0.4) 34%, rgba(255, 255, 255, 0) 56%),
-    linear-gradient(90deg,
-      rgba(255, 255, 255, 0.94) 0%,
-      rgba(255, 255, 255, 0.92) 44%,
-      rgba(255, 255, 255, 0.72) 54%,
-      rgba(255, 255, 255, 0.28) 66%,
-      rgba(255, 255, 255, 0) 80%);
+  background: linear-gradient(90deg,
+    #FFFFFF 0%,
+    rgba(255, 255, 255, 0.9) 5%,
+    rgba(255, 255, 255, 0.45) 15%,
+    rgba(255, 255, 255, 0.12) 25%,
+    rgba(255, 255, 255, 0) 34%);
+
+}
+
+
+@media (min-width: 1101px) {
+
+  .hero-image {
+
+    top: 0;
+
+    left: 48%;
+
+  }
+
+
+  .hero-image img {
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center bottom;
+
+  }
 
 }
 
@@ -1680,7 +1702,7 @@ footer {
 
     object-fit: cover;
 
-    object-position: 80% center;
+    object-position: center 78%;
 
   }
 

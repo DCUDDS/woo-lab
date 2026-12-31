@@ -45,7 +45,7 @@
 ## 연구 모식도·일러스트
 - 연구 모식도 images/research-framework.jpg (가로로 긴 그림, 약 1880×830 — 글자가 많은 그림이라 1200px 규칙의 예외. research.html 소개글 아래와 index.html Research Areas 요약 블록의 <figure class="research-framework">). 흐름: Drug candidates → Formulation design(01~04 + AI) → Patient benefit.
 - 홈 상단 그림은 사용자가 준 마이크로니들 현미경 사진(원본 색, 검은 배경)이다. 배경을 밝게 바꾼 버전은 사용자가 택하지 않았다. 교체하면 index.html의 home-hero.jpg?v=날짜 숫자도 바꾼다.
-- 홈 상단 그림 images/home-hero.jpg (약 1980×790 — 히어로 전체 폭에 깔리므로 1200px 규칙의 예외). index.html의 .hero-wrap 안 <figure class="hero-image">. 데스크톱(1101px 이상)은 사진이 히어로 아래쪽 전체 폭에 깔리고, 흰색 그라데이션으로 왼쪽(글 영역)은 흐린 워터마크·오른쪽은 선명하게 보인다. 그래서 사진의 중요한 내용은 오른쪽 절반에 있어야 한다. 1100px 이하는 사진이 글 위 띠로 올라간다.
+- 홈 상단 그림 images/home-hero.jpg (1400×1376, 정사각형에 가까움 — 1200px 규칙의 예외). index.html의 .hero-wrap 안 <figure class="hero-image">. 데스크톱(1101px 이상)은 사진이 히어로 오른쪽 절반(왼쪽 48%부터)을 채우고 왼쪽 가장자리만 흰색으로 부드럽게 이어진다. 글은 왼쪽 절반에 있어 사진과 겹치지 않는다. 사진은 아래쪽 기준으로 잘린다. 1100px 이하는 사진이 글 위 띠로 올라간다.
 - 분야별 그림 images/research-{oral,microneedle,nano,topical,ai}.jpg (1200×800, research.html 각 .research-item의 <figure class="research-image">). 01 Oral Bioavailability, 02 Microneedles, 03 Nanoparticle & Micelle Carriers, 04 Topical & Transdermal, 05 AI-driven Formulation Design. 세로 목록이며 짝수 항목은 그림이 왼쪽.
 - 분야별 그림·모식도 스타일: 귀여운 3D 클레이 미니어처 일러스트(밝은 배경 위에 노트북 화면의 분석 그래프 + 제형/약 + 연구 주제 요소). 사진 장면이나 추상 이미지는 쓰지 않는다. 현재 그림은 Claude가 Blender(3D 프로그램)로 만든 것이며, 사용자가 GPT 등으로 만든 그림을 주면 교체한다.
 - Formulation Platforms & Methods(research.html): 3열×2행. 1행 Platform(Solid Dispersion & Inclusion, Lipid-based Systems, Polymeric Carriers), 2행 Method(Particle Engineering, Characterization & PK, Machine Learning & QbD, 윗선 브론즈). 카드는 아이콘 + 구분 라벨 + 제목 + 설명 + 키워드 칩. 아이콘 images/approach-{sd,lipid,polymer,particle,charac,ml}.svg (64×64 색 채운 플랫 아이콘, 아래 색상만 사용).
