@@ -15,6 +15,7 @@
 - 사이트는 다중 페이지 구조: index.html(히어로 + About + Research Areas 요약 + Latest News), research.html, people.html, publications.html, news.html, contact.html + 공용 style.css, script.js + images/ 폴더. GitHub Pages가 main 브랜치를 배포한다.
 - 헤더(로고 + 메뉴)와 푸터는 6개 HTML 파일에 같은 마크업이 각각 들어 있다. 메뉴·로고·푸터를 바꿀 때는 6개 파일을 모두 수정한다. 현재 페이지 메뉴에는 class="active" aria-current="page"를 붙인다.
 - 로고는 images/lab-logo.png(투명 배경, 가로형, 파란색 마이크로니들 그림 + "DDS Lab"). 바꿀 때는 같은 이름으로 덮어쓴다.
+- style.css를 수정하면 6개 HTML의 style.css?v=날짜 숫자도 함께 새 값으로 바꾼다(브라우저가 예전 파일을 보여주지 않게 하기 위함).
 - 스타일은 style.css, 스크립트(구 주소 index.html#research 등의 리다이렉트, 논문 번호·연도별 개수 자동 생성)는 script.js에서만 수정한다.
 - 요청을 받으면 수정 → 브라우저(Playwright)로 바뀐 페이지를 데스크톱 1400px, 모바일 390px 화면 확인 → main에 바로 커밋·푸시한다. main에 직접 푸시할 수 없는 환경이면 작업 브랜치에 푸시한 뒤 풀 리퀘스트를 만들고, 사용자에게 GitHub에서 "Merge pull request" 버튼을 누르는 방법을 알려준다.
 - 결과가 달라지는 정보(저자 순서, 직위, 어느 사진을 바꿀지 등)가 모호할 때만 질문한다.
@@ -36,6 +37,7 @@
 ## 이미지
 - 사진은 긴 변 1200px 이하 JPG(품질 85 내외, 가능하면 300KB 이하)로 변환해 images/ 아래에 영문 소문자-하이픈 파일명으로 저장. 새 멤버 사진은 images/people/.
 - "이 이미지로 바꿔줘"면 새 파일로 교체하고, 이전 파일은 다른 곳에서 참조하지 않는지 확인한 뒤 삭제한다. 그림 내용이 바뀌면 img의 alt 설명도 새 그림에 맞게 고친다.
+- 연구실 사진 images/lab-{overview,microscopes,main-room,wet-bench,centrifuge}.jpg는 index.html의 Our Laboratory 구역(.lab-photos, 3칸 배치, 첫 사진은 두 칸)에 있다.
 - 모든 img에 alt를 단다.
 - 새 그림 생성 프롬프트는 저장소의 IMAGE_PROMPTS.md에 있다. 사용자가 다른 그림을 원하면 같은 스타일로 프롬프트를 새로 써 준다.
 
