@@ -43,6 +43,7 @@ Three columns from left to right, each with a dark-teal rounded header pill:
 Aspect ratio about 2.25:1 (for example 1880×830).
 
 ## 7. home-hero.jpg — 홈 상단 사진 (아주 가로로 긴 사진, 약 2.5:1)
+(현재는 연구실에서 찍은 마이크로니들 현미경 사진을 쓰고 있다. 다른 그림으로 바꿀 때만 아래 문구를 쓴다.)
 이 그림만 사진풍이다. 왼쪽은 글자 아래 흐리게 깔리므로 중요한 내용은 오른쪽 절반에 둔다.
 
 Photorealistic wide photograph of a modern pharmaceutics formulation laboratory in soft natural daylight, teal and warm wood tones. Left third (calm, slightly out of focus): a researcher in a white lab coat seen from the torso down, face out of frame, holding a tablet; a stack of textbooks whose spines read "Pharmaceutics", "Drug Delivery", "Biopharmaceutics". Right two-thirds (sharp, detailed): a monitor showing dissolution profiles and a particle size distribution chart; a bench with a dissolution tester, an analytical balance, glass beakers, vials of white powder, a small spray dryer, capsules and a tablet blister. No logos, no brand names, no watermark. Aspect ratio about 2.5:1 (for example 1980×790).
