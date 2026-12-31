@@ -43,15 +43,15 @@
 - 실제 마이크로니들 사진 images/microneedle-{array,fluorescence}.jpg는 research.html 02 Microneedles 큰 사진 아래(.research-photos)에 있다. 원본이 작아(array 243px, fluorescence 442px) 크게 쓰지 않는다. 고해상도 원본을 받으면 교체한다.
 - 03 Nanoparticle에는 전자현미경 사진 images/particles-sem-{spherical,rough}.jpg, 04 Topical에는 STAR particles 사진 images/star-particles-{skin,formulation}.jpg가 있다(999×740).
 - 모든 img에 alt를 단다.
-- IMAGE_PROMPTS.md는 3D 일러스트용 프롬프트다(지금 3D 그림은 05 AI만). 사용자가 그림을 요청할 때만 참고한다.
+- IMAGE_PROMPTS.md는 3D 일러스트용 프롬프트다(지금은 3D 그림을 쓰지 않는다). 사용자가 그림을 요청할 때만 참고한다.
 
 ## 연구 모식도·일러스트
-- 사용자가 "AI스러운" 3D 일러스트를 줄이길 원해 02·03·04의 3D 그림은 실제 사진으로 바꿨다. 01 Oral은 사용자가 준 사진풍 그림(분말·비커·정제·캡슐)으로 바꿨고, 05 AI만 3D 그림을 그대로 유지한다.
+- 사용자가 "AI스러운" 3D 일러스트를 줄이길 원해 02·03·04의 3D 그림은 실제 사진으로 바꿨다. 01 Oral과 05 AI도 사용자가 준 사진풍 그림으로 바꿔, 3D 그림은 이제 쓰지 않는다.
 - 연구 모식도 images/research-framework.jpg (1902×759, 글자가 많아 1200px 규칙의 예외)는 사용자가 준 남색·청록 선 그림이다. index.html Research Areas와 research.html 소개글 아래의 <figure class="research-framework">. 흐름: Drug candidates → Formulation strategies → Research goals. 휴대폰(800px 이하)에서는 같은 그림의 세 칸을 위아래로 이어 붙인 images/research-framework-mobile.jpg가 나온다. 교체하면 이 파일도 새로 만들고,  두 파일의 ?v= 숫자와 alt도 바꾼다.
 - 홈 상단 그림은 사용자가 준 마이크로니들 현미경 사진(원본 색, 검은 배경)이다. 배경을 밝게 바꾼 버전은 사용자가 택하지 않았다. 교체하면 index.html의 home-hero.jpg?v=날짜 숫자도 바꾼다.
 - 홈 상단 그림 images/home-hero.jpg (1531×1505, 정사각형에 가까움 — 1200px 규칙의 예외). index.html의 .hero-wrap 안 <figure class="hero-image">. 데스크톱(1101px 이상)은 사진이 히어로 오른쪽 절반(왼쪽 48%부터)을 채우고 왼쪽 가장자리만 흰색으로 부드럽게 이어진다. 글은 왼쪽 절반에 있어 사진과 겹치지 않는다. 사진은 아래쪽 기준으로 잘린다. 1100px 이하는 사진이 글 위 띠로 올라간다.
 - 홈 상단은 사진 3장이 6초마다 자동으로 바뀐다(첫 번째: images/home-hero-3.jpg, 형광 마이크로니들, 원본이 442×361로 작아 3배로 늘린 것이라 고해상도 원본을 받으면 교체. 두 번째: images/home-hero.jpg, 분홍. 세 번째: images/home-hero-2.jpg, 투명 마이크로니들, 원본의 1 mm 눈금자는 잘라냈다). .hero-image 안에 img를 추가하면 script.js가 점과 자동 넘김을 만든다. 첫 img에만 class="active". 점을 누르면 자동 넘김이 멈춘다. script.js를 수정하면 6개 HTML의 script.js?v=날짜 숫자도 바꾼다.
-- research.html 분야별 사진(.research-item의 <figure class="research-image">): 01 Oral Bioavailability(research-oral.jpg, 사용자가 준 사진풍 그림), 02 Microneedles(research-microneedle.jpg + 작은 사진 2장), 03 Nanoparticle & Micelle Carriers와 04 Topical & Transdermal(.research-photos-pair, 세로 사진 2장), 05 AI-driven Formulation Design(research-ai.jpg, 3D 그림). 세로 목록이며 짝수 항목은 그림이 왼쪽.
+- research.html 분야별 사진(.research-item의 <figure class="research-image">): 01 Oral Bioavailability(research-oral.jpg, 사용자가 준 사진풍 그림), 02 Microneedles(research-microneedle.jpg + 작은 사진 2장), 03 Nanoparticle & Micelle Carriers와 04 Topical & Transdermal(.research-photos-pair, 세로 사진 2장), 05 AI-driven Formulation Design(research-ai.jpg, 사용자가 준 사진풍 그림. 화면 속 그래프는 예시이며 실제 결과가 아니다). 세로 목록이며 짝수 항목은 그림이 왼쪽.
 - Formulation Platforms & Methods(research.html): 3열×2행. 1행 Platform(Solid Dispersion & Inclusion, Lipid-based Systems, Polymeric Carriers), 2행 Method(Particle Engineering, Characterization & PK, Machine Learning & QbD, 윗선 브론즈). 카드는 아이콘 + 구분 라벨 + 제목 + 설명 + 키워드 칩. 아이콘 images/approach-{sd,lipid,polymer,particle,charac,ml}.svg (64×64 색 채운 플랫 아이콘, 아래 색상만 사용).
 - 색상: --main #174A45, --accent #B5844A, --gray #6F7774, --line #E3E7E5. 보조 틸 #2E6B64 #5E938B #A9C8C2 #DCEAE7 #F2F7F6, 보조 브론즈 #D9B98C #F3E7D6 #8C6334. 연구실 색을 바꾸고 싶다고 하면 style.css의 :root 변수와 SVG 아이콘 색을 함께 바꾸고, 그림 프롬프트의 색 지정도 바꿔 준다.
 
