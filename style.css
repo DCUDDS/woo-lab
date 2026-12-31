@@ -1509,6 +1509,14 @@ section {
 }
 
 
+.contact .contact-notice {
+  margin-top: 26px;
+  color: var(--main);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+
 .contact a {
 
   color: var(--main);
