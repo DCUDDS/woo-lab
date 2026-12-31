@@ -9,7 +9,7 @@
 - PI의 학력·경력 중 박사학위 연도.
 - 지도: contact.html의 지도는 "대구가톨릭대학교 효성캠퍼스" 검색어로 되어 있다. 성토마스관(D9) 좌표를 알게 되면 q=위도,경도&z=18 로 바꾼다.
 - 논문 25편은 PubMed·Crossref에서 확인해 넣었다(정오표와 동명이인 논문 제외). 빠진 논문이 있는지 사용자 확인이 필요하다. 교신저자 표시는 하지 않았다.
-- 연구 분야 설명(research.html)과 About 문구(index.html)는 초안이다. 사용자가 다르다고 하면 고친다.
+- 연구 분야 설명(research.html)은 초안이다(index.html의 About 문구는 사용자가 준 한글·영문 원문이다). 사용자가 다르다고 하면 고친다.
 
 ## 기본 작업 방식
 - 사이트는 다중 페이지 구조: index.html(히어로 + About + Research Areas 요약 + Latest News), research.html, people.html, publications.html, news.html, contact.html + 공용 style.css, script.js + images/ 폴더. GitHub Pages가 main 브랜치를 배포한다.
