@@ -39,6 +39,7 @@
 - "이 이미지로 바꿔줘"면 새 파일로 교체하고, 이전 파일은 다른 곳에서 참조하지 않는지 확인한 뒤 삭제한다. 그림 내용이 바뀌면 img의 alt 설명도 새 그림에 맞게 고친다.
 - 연구실 사진 images/lab-{overview,microscopes,main-room,wet-bench,centrifuge}.jpg는 index.html의 Our Laboratory 구역(.lab-photos, 3칸 배치, 첫 사진은 두 칸)에 있다.
 - 실제 마이크로니들 사진 images/microneedle-{array,fluorescence}.jpg는 research.html 02 Microneedles 그림 아래(.research-photos)에 있다. 원본이 작아(array 243px, fluorescence 442px) 크게 쓰지 않는다. 고해상도 원본을 받으면 교체한다.
+- 같은 방식(.research-photos)으로 03 Nanoparticle 아래에 전자현미경 사진 images/particles-sem-{spherical,rough}.jpg, 04 Topical 아래에 STAR particles 사진 images/star-particles-{skin,formulation}.jpg가 있다(999×740).
 - 모든 img에 alt를 단다.
 - 새 그림 생성 프롬프트는 저장소의 IMAGE_PROMPTS.md에 있다. 사용자가 다른 그림을 원하면 같은 스타일로 프롬프트를 새로 써 준다.
 
